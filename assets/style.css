@@ -1,0 +1,106 @@
+body {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+  background: url(../assets/sfondo.png) no-repeat center center top;
+  background-size: cover;
+}
+/* HEADER */
+header {
+  background: #19a3d5;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+header h1 {
+  margin: 0;
+}
+header p {
+  margin: 5px 0 15px;
+  font-size: 14px;
+}
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+}
+/* MAIN CONTENT */
+main {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 20px;
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.9);
+  min-height: 1200px;
+}
+.meta {
+  font-size: 14px;
+  color: #666;
+}
+/*TABLE*/
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+Th,
+td {
+  border: 1px solid #ccc;
+  padding: 6px;
+  text-align: center;
+}
+th {
+  background: #3ec4d3;
+  color: #fff;
+}
+/*NEWSLETTER*/
+.newsletter {
+  background: #f4f4f4;
+  padding: 15px;
+  margin: 20px 0;
+  text-align: center;
+}
+.newsletter input {
+  padding: 6px;
+}
+.newsletter button {
+  padding: 6px 1px;
+  background: #3ec4d3;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+/* ARTICOLI */
+.articoli .articolo {
+  background: white;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+.artricoli a {
+  text-decoration: none;
+  color: blue;
+  font-weight: bold;
+}
+.articoli p {
+  font-size: 13px;
+  margin: 5px 0 0;
+}
+/* FOOTER */
+footer {
+  background: #004d66;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  font-size: 13px;
+}
+.logo {
+  width: 100px;
+  display: block;
+  margin: 0 auto 10px;
+}
+video,
+iframe {
+  max-width: 100%;
+  display: block;
+  margin: 20px auto;
+}
