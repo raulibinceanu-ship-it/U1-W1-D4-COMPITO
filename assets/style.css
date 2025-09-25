@@ -4,22 +4,50 @@ body {
   font-style: normal;
   background: url(../assets/sfondo.png) no-repeat center center top;
   background-size: cover;
+  background: #f4f4f4;
+  margin: 0;
 }
-/* HEADER */
-header {
-  background: #19a3d5;
+.header-box {
+  background: #3ab7e1;
   color: #fff;
   text-align: center;
   padding: 20px;
+  max-width: 700px;
+  margin: 20px auto;
 }
-header h1 {
+.header-box h1 {
   margin: 0;
 }
-header p {
+.header-box p {
   margin: 5px 0 15px;
   font-size: 14px;
 }
-header nav a {
+.header-box nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+}
+/* HEADER */
+header {
+  background: transparent;
+  padding: 20px;
+}
+.header-box {
+  background: #3ab7e1;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+.header-box h1 {
+  margin: 0;
+}
+.header-box p {
+  margin: 5px 0 15px;
+  font-size: 14px;
+}
+.header-box nav a {
   color: #fff;
   text-decoration: none;
   margin: 0 10px;
@@ -32,6 +60,7 @@ main {
   max-width: 500px;
   background: rgba(255, 255, 255, 0.9);
   min-height: 1200px;
+  border-radius: 50px;
 }
 .meta {
   font-size: 14px;
